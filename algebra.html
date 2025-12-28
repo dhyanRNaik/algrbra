@@ -1,0 +1,760 @@
+
+<head>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5152736550010671"
+     crossorigin="anonymous"></script>
+    <title>Algebra Master - Complete Tutorial & Learning Hub</title>
+    <link rel="stylesheet" href="algebra-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-calculator"></i>
+                <span>Algebra Master</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#lessons" class="nav-link">Lessons</a></li>
+                <li><a href="#calculator" class="nav-link">Calculator</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Master Algebra Like Never Before</h1>
+            <p>Learn algebra from basics to advanced concepts with interactive tutorials, real-world examples, and practice problems</p>
+            <button class="cta-btn" onclick="scrollToSection('lessons')">Start Learning Now</button>
+        </div>
+        <div class="hero-visual">
+            <div class="animated-shapes">
+                <div class="shape shape1"></div>
+                <div class="shape shape2"></div>
+                <div class="shape shape3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Why Choose Algebra Master?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-book"></i>
+                <h3>Comprehensive Lessons</h3>
+                <p>Complete coverage from variables and equations to advanced calculus preparation</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-tasks"></i>
+                <h3>Interactive Practice</h3>
+                <p>Solve problems with instant feedback and step-by-step solutions</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Progress Tracking</h3>
+                <p>Monitor your learning journey and identify areas for improvement</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-calculator"></i>
+                <h3>Advanced Tools</h3>
+                <p>Use our powerful calculator and equation solver for verification</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-video"></i>
+                <h3>Visual Learning</h3>
+                <p>Animated explanations and graphical representations of concepts</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-trophy"></i>
+                <h3>Gamified Learning</h3>
+                <p>Earn badges, take quizzes, and challenge yourself with achievements</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lessons Section -->
+    <section id="lessons" class="lessons">
+        <h2>Course Curriculum</h2>
+        <div class="lessons-container">
+            <!-- Beginner Level -->
+            <div class="level-group">
+                <h3 class="level-title">🟢 Beginner Level</h3>
+                <div class="lesson-grid">
+                    <div class="lesson-card" onclick="openLesson('lesson1')">
+                        <div class="lesson-icon">①</div>
+                        <h4>Variables & Expressions</h4>
+                        <p>Learn what variables are and how to write algebraic expressions</p>
+                        <span class="difficulty">Beginner</span>
+                    </div>
+                    <div class="lesson-card" onclick="openLesson('lesson2')">
+                        <div class="lesson-icon">②</div>
+                        <h4>Solving One-Step Equations</h4>
+                        <p>Master the basics of solving simple equations</p>
+                        <span class="difficulty">Beginner</span>
+                    </div>
+                    <div class="lesson-card" onclick="openLesson('lesson3')">
+                        <div class="lesson-icon">③</div>
+                        <h4>Two-Step Equations</h4>
+                        <p>Solve equations using multiple operations</p>
+                        <span class="difficulty">Beginner</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Intermediate Level -->
+            <div class="level-group">
+                <h3 class="level-title">🟡 Intermediate Level</h3>
+                <div class="lesson-grid">
+                    <div class="lesson-card" onclick="openLesson('lesson4')">
+                        <div class="lesson-icon">④</div>
+                        <h4>Linear Equations & Inequalities</h4>
+                        <p>Work with linear equations in one and two variables</p>
+                        <span class="difficulty">Intermediate</span>
+                    </div>
+                    <div class="lesson-card" onclick="openLesson('lesson5')">
+                        <div class="lesson-icon">⑤</div>
+                        <h4>Polynomials & Operations</h4>
+                        <p>Add, subtract, multiply, and divide polynomials</p>
+                        <span class="difficulty">Intermediate</span>
+                    </div>
+                    <div class="lesson-card" onclick="openLesson('lesson6')">
+                        <div class="lesson-icon">⑥</div>
+                        <h4>Factoring Techniques</h4>
+                        <p>Master various factoring methods and applications</p>
+                        <span class="difficulty">Intermediate</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Level -->
+            <div class="level-group">
+                <h3 class="level-title">🔴 Advanced Level</h3>
+                <div class="lesson-grid">
+                    <div class="lesson-card" onclick="openLesson('lesson7')">
+                        <div class="lesson-icon">⑦</div>
+                        <h4>Quadratic Equations</h4>
+                        <p>Solve quadratic equations using multiple methods</p>
+                        <span class="difficulty">Advanced</span>
+                    </div>
+                    <div class="lesson-card" onclick="openLesson('lesson8')">
+                        <div class="lesson-icon">⑧</div>
+                        <h4>Systems of Equations</h4>
+                        <p>Solve systems using substitution, elimination, and matrices</p>
+                        <span class="difficulty">Advanced</span>
+                    </div>
+                    <div class="lesson-card" onclick="openLesson('lesson9')">
+                        <div class="lesson-icon">⑨</div>
+                        <h4>Exponentials & Logarithms</h4>
+                        <p>Understand exponential functions and logarithmic equations</p>
+                        <span class="difficulty">Advanced</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lesson Modal -->
+    <div id="lessonModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="lessonContent"></div>
+        </div>
+    </div>
+
+    <!-- Advanced Calculator Section -->
+    <section id="calculator" class="calculator-section">
+        <h2>Algebra Master Equation Solver Pro</h2>
+        <div class="solver-tabs">
+            <button class="tab-btn active" onclick="switchTab('linear')">Linear</button>
+            <button class="tab-btn" onclick="switchTab('quadratic')">Quadratic</button>
+            <button class="tab-btn" onclick="switchTab('polynomial')">Polynomial</button>
+            <button class="tab-btn" onclick="switchTab('system')">Systems</button>
+        </div>
+
+        <div class="calculator-container">
+            <!-- Linear Equation Solver -->
+            <div id="linear" class="solver-tab active">
+                <div class="calc-box">
+                    <h3>Linear Equation Solver</h3>
+                    <p class="info-text">Solves equations like: ax + b = c</p>
+                    <div class="calc-input-group">
+                        <label>Coefficient of x (a):</label>
+                        <input type="number" id="linearA" placeholder="e.g., 2" step="0.01">
+                        <label>Constant term (b):</label>
+                        <input type="number" id="linearB" placeholder="e.g., 5" step="0.01">
+                        <label>Result (c):</label>
+                        <input type="number" id="linearC" placeholder="e.g., 13" step="0.01">
+                        <button class="calc-btn" onclick="solveLinear()">Solve Linear Equation</button>
+                    </div>
+                    <div id="linearOutput" class="solution-output"></div>
+                </div>
+            </div>
+
+            <!-- Quadratic Equation Solver -->
+            <div id="quadratic" class="solver-tab">
+                <div class="calc-box">
+                    <h3>Quadratic Equation Solver</h3>
+                    <p class="info-text">Solves equations like: ax² + bx + c = 0</p>
+                    <div class="calc-input-group">
+                        <label>Coefficient of x² (a):</label>
+                        <input type="number" id="quadA" placeholder="e.g., 1" step="0.01">
+                        <label>Coefficient of x (b):</label>
+                        <input type="number" id="quadB" placeholder="e.g., 5" step="0.01">
+                        <label>Constant term (c):</label>
+                        <input type="number" id="quadC" placeholder="e.g., 6" step="0.01">
+                        <button class="calc-btn" onclick="solveQuadratic()">Solve Quadratic</button>
+                    </div>
+                    <div id="quadOutput" class="solution-output"></div>
+                </div>
+            </div>
+
+            <!-- Polynomial Solver -->
+            <div id="polynomial" class="solver-tab">
+                <div class="calc-box">
+                    <h3>Polynomial Equation Solver</h3>
+                    <p class="info-text">Enter polynomial equation (e.g., x^3 - 2x^2 + x - 2 = 0)</p>
+                    <div class="calc-input-group">
+                        <label>Enter equation:</label>
+                        <textarea id="polyInput" placeholder="x^3 - 2x^2 + x - 2 = 0" rows="3"></textarea>
+                        <button class="calc-btn" onclick="solvePolynomial()">Analyze Polynomial</button>
+                    </div>
+                    <div id="polyOutput" class="solution-output"></div>
+                </div>
+            </div>
+
+            <!-- System of Equations Solver -->
+            <div id="system" class="solver-tab">
+                <div class="calc-box">
+                    <h3>System of Linear Equations</h3>
+                    <p class="info-text">Solves 2x2 systems</p>
+                    <div class="calc-input-group">
+                        <label>Equation 1: a₁x + b₁y = c₁</label>
+                        <div class="system-row">
+                            <input type="number" id="sys1a" placeholder="a₁" step="0.01">
+                            <input type="number" id="sys1b" placeholder="b₁" step="0.01">
+                            <input type="number" id="sys1c" placeholder="c₁" step="0.01">
+                        </div>
+                        <label>Equation 2: a₂x + b₂y = c₂</label>
+                        <div class="system-row">
+                            <input type="number" id="sys2a" placeholder="a₂" step="0.01">
+                            <input type="number" id="sys2b" placeholder="b₂" step="0.01">
+                            <input type="number" id="sys2c" placeholder="c₂" step="0.01">
+                        </div>
+                        <button class="calc-btn" onclick="solveSystem()">Solve System</button>
+                    </div>
+                    <div id="sysOutput" class="solution-output"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Basic Operations -->
+        <div class="calculator-container" style="margin-top: 2rem;">
+            <div class="calc-box">
+                <h3>Quick Calculator</h3>
+                <div class="calc-grid">
+                    <input type="number" id="num1" placeholder="Number 1">
+                    <select id="operation">
+                        <option value="+">+</option>
+                        <option value="-">-</option>
+                        <option value="*">×</option>
+                        <option value="/">÷</option>
+                        <option value="^">^</option>
+                    </select>
+                    <input type="number" id="num2" placeholder="Number 2">
+                    <button class="calc-btn" onclick="basicCalc()">Calculate</button>
+                </div>
+                <div id="calcOutput" class="calc-output"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VR Learning Experience Section -->
+    <section class="vr-section">
+        <h2>Virtual Reality Learning Experience</h2>
+        <p class="section-subtitle">Immersive 3D Algebra Learning - Available Now!</p>
+        <div class="vr-tabs">
+            <button class="vr-tab-btn active" onclick="switchVRTab('visualizer')">3D Visualizer</button>
+            <button class="vr-tab-btn" onclick="switchVRTab('games')">VR Games</button>
+            <button class="vr-tab-btn" onclick="switchVRTab('classroom')">Classroom</button>
+            <button class="vr-tab-btn" onclick="switchVRTab('preview')">Preview</button>
+        </div>
+        
+        <div id="visualizer" class="vr-tab-content active">
+            <div class="vr-grid">
+                <div class="vr-card">
+                    <div class="vr-icon">🥽</div>
+                    <h3>3D Equation Visualization</h3>
+                    <p>See algebraic equations come to life in interactive 3D space. Rotate and manipulate graphs to understand concepts better.</p>
+                    <div class="vr-preview">
+                        <canvas id="equationCanvas" width="300" height="300"></canvas>
+                    </div>
+                    <button class="vr-demo-btn" onclick="demo3DEquation()">Try Demo</button>
+                    <span class="premium-badge">VR Master</span>
+                </div>
+                <div class="vr-card">
+                    <div class="vr-icon">📊</div>
+                    <h3>Data Visualization Lab</h3>
+                    <p>Explore functions, graphs, and data sets in a fully immersive 3D environment with real-time calculations.</p>
+                    <div class="vr-preview">
+                        <div class="graph-placeholder">
+                            <svg width="100%" height="200" viewBox="0 0 300 200">
+                                <line x1="0" y1="100" x2="300" y2="100" stroke="#06b6d4" stroke-width="2"/>
+                                <line x1="150" y1="0" x2="150" y2="200" stroke="#06b6d4" stroke-width="2"/>
+                                <path d="M 50 150 Q 150 50 250 150" stroke="#ec4899" stroke-width="3" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <button class="vr-demo-btn" onclick="demoGraphLab()">Try Demo</button>
+                    <span class="premium-badge">VR Master</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="games" class="vr-tab-content">
+            <div class="vr-grid">
+                <div class="vr-card">
+                    <div class="vr-icon">🎮</div>
+                    <h3>Gamified VR Challenges</h3>
+                    <p>Complete algebra challenges in an immersive virtual environment. Earn points and unlock achievements.</p>
+                    <div class="game-stats">
+                        <p>🏆 Level: Beginner</p>
+                        <p>⭐ Points Available: 1000</p>
+                        <p>🎯 Challenges: 10</p>
+                    </div>
+                    <button class="vr-demo-btn" onclick="startVRGame()">Start Challenge</button>
+                    <span class="premium-badge">VR Master</span>
+                </div>
+                <div class="vr-card">
+                    <div class="vr-icon">🏅</div>
+                    <h3>Achievement System</h3>
+                    <p>Unlock badges and achievements as you master different algebra topics in VR.</p>
+                    <div class="achievements-preview">
+                        <div class="achievement">🥇 Equation Master</div>
+                        <div class="achievement">🥈 Graph Explorer</div>
+                        <div class="achievement">🥉 Solver Expert</div>
+                        <div class="achievement">🌟 VR Pioneer</div>
+                    </div>
+                    <button class="vr-demo-btn" onclick="viewAchievements()">View All</button>
+                    <span class="premium-badge">VR Master</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="classroom" class="vr-tab-content">
+            <div class="vr-grid">
+                <div class="vr-card">
+                    <div class="vr-icon">🌍</div>
+                    <h3>Collaborative VR Classrooms</h3>
+                    <p>Learn together with students worldwide in shared virtual spaces. Real-time problem solving with peers.</p>
+                    <div class="classroom-info">
+                        <p>👥 Online Now: 234 students</p>
+                        <p>🌐 Active Classrooms: 12</p>
+                        <p>📍 Locations: 45 countries</p>
+                    </div>
+                    <button class="vr-demo-btn" onclick="joinVRClassroom()">Join Classroom</button>
+                    <span class="premium-badge">VR Master</span>
+                </div>
+                <div class="vr-card">
+                    <div class="vr-icon">👥</div>
+                    <h3>Study Groups</h3>
+                    <p>Create or join study groups with up to 5 peers to solve algebra problems together in VR.</p>
+                    <div class="study-groups">
+                        <div class="group-item">
+                            <strong>Quadratic Masters</strong> - 3/5 members
+                            <button class="join-btn" onclick="joinGroup('quadratic')">Join</button>
+                        </div>
+                        <div class="group-item">
+                            <strong>Polynomial Pros</strong> - 2/5 members
+                            <button class="join-btn" onclick="joinGroup('polynomial')">Join</button>
+                        </div>
+                    </div>
+                    <span class="premium-badge">VR Master</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="preview" class="vr-tab-content">
+            <div class="vr-grid">
+                <div class="vr-card full-width">
+                    <h3>🎬 VR Experience Preview</h3>
+                    <p>This is a glimpse of what VR Master members get to experience:</p>
+                    <div class="vr-feature-list">
+                        <div class="feature-item">
+                            <strong>✓ Real-time 3D Graphing:</strong> Watch equations transform in 3D space as you change coefficients
+                        </div>
+                        <div class="feature-item">
+                            <strong>✓ Interactive Problem Solving:</strong> Grab and manipulate equations with your hands
+                        </div>
+                        <div class="feature-item">
+                            <strong>✓ Immersive Games:</strong> Play algebra games in fully rendered 3D environments
+                        </div>
+                        <div class="feature-item">
+                            <strong>✓ Global Classrooms:</strong> Learn with students from around the world
+                        </div>
+                        <div class="feature-item">
+                            <strong>✓ Progress Tracking:</strong> See your VR learning stats and achievements
+                        </div>
+                        <div class="feature-item">
+                            <strong>✓ VR Certificates:</strong> Earn special VR completion badges
+                        </div>
+                    </div>
+                    <button class="premium-btn" onclick="upgradeToVRMaster()">Upgrade to VR Master - $19.99/month</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comprehensive Algebra Theory Section -->
+    <section class="theory-section">
+        <h2>Complete Algebra Theory & Foundations</h2>
+        <div class="theory-tabs">
+            <button class="theory-tab-btn active" onclick="switchTheoryTab('fundamentals')">Fundamentals</button>
+            <button class="theory-tab-btn" onclick="switchTheoryTab('equations')">Equations</button>
+            <button class="theory-tab-btn" onclick="switchTheoryTab('functions')">Functions</button>
+            <button class="theory-tab-btn" onclick="switchTheoryTab('advanced')">Advanced Topics</button>
+        </div>
+        <div id="theory-content" class="theory-content"></div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz-section">
+        <h2>Test Your Knowledge</h2>
+        <div class="quiz-container">
+            <div class="quiz-info">
+                <p>Question <span id="questionNum">1</span> of <span id="totalQuestions">5</span></p>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+            </div>
+            <div id="quizContent" class="quiz-content"></div>
+            <div class="quiz-buttons">
+                <button class="quiz-btn" onclick="previousQuestion()" id="prevBtn" disabled>Previous</button>
+                <button class="quiz-btn" onclick="nextQuestion()" id="nextBtn">Next</button>
+                <button class="quiz-btn submit-btn" onclick="submitQuiz()" id="submitBtn" style="display:none;">Submit Quiz</button>
+            </div>
+        </div>
+        <div id="quizResults" class="quiz-results" style="display:none;"></div>
+    </section>
+
+    <!-- Pricing & Monetization Section -->
+    <section id="pricing" class="pricing-section">
+        <h2>Subscription Plans - Unlock Full Potential</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-header">Free</div>
+                <div class="pricing-price">$0<span>/month</span></div>
+                <ul class="pricing-features">
+                    <li>✓ Basic Lessons (9 courses)</li>
+                    <li>✓ Quiz Access</li>
+                    <li>✓ Basic Calculator</li>
+                    <li>✗ VR Features</li>
+                    <li>✗ Advanced Solver</li>
+                    <li>✗ Premium Support</li>
+                </ul>
+                <button class="pricing-btn" onclick="selectPlan('free')">Current Plan</button>
+            </div>
+
+            <div class="pricing-card featured">
+                <div class="pricing-badge">Most Popular</div>
+                <div class="pricing-header">Pro</div>
+                <div class="pricing-price">$9.99<span>/month</span></div>
+                <ul class="pricing-features">
+                    <li>✓ All Free Features</li>
+                    <li>✓ Advanced Equation Solver</li>
+                    <li>✓ 50+ Theory Modules</li>
+                    <li>✓ Ad-Free Experience</li>
+                    <li>✓ Certificate Courses</li>
+                    <li>✓ Email Support</li>
+                </ul>
+                <button class="pricing-btn primary-btn" onclick="selectPlan('pro')">Upgrade to Pro</button>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-header">VR Master</div>
+                <div class="pricing-price">$19.99<span>/month</span></div>
+                <ul class="pricing-features">
+                    <li>✓ All Pro Features</li>
+                    <li>✓ VR Learning Suite</li>
+                    <li>✓ 3D Visualizations</li>
+                    <li>✓ Gamified VR Challenges</li>
+                    <li>✓ 1-on-1 Tutoring</li>
+                    <li>✓ Priority Support 24/7</li>
+                </ul>
+                <button class="pricing-btn" onclick="selectPlan('vr-master')">Upgrade to VR Master</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-item">
+            <h3>50,000+</h3>
+            <p>Active Learners</p>
+        </div>
+        <div class="stat-item">
+            <h3>1000+</h3>
+            <p>Practice Problems</p>
+        </div>
+        <div class="stat-item">
+            <h3>150+</h3>
+            <p>Video Tutorials</p>
+        </div>
+        <div class="stat-item">
+            <h3>4.9★</h3>
+            <p>User Rating</p>
+        </div>
+    </section>
+
+    <!-- Monetization & Affiliate Section -->
+    <section class="monetization-section">
+        <h2>Earn Money With Us - Affiliate Program</h2>
+        <div class="monetization-content">
+            <div class="monetization-card">
+                <h3>Become a Math Tutor</h3>
+                <p>Earn $20-50 per hour teaching students through our platform</p>
+                <button class="affiliate-btn" onclick="applyAsTutor()">Apply as Tutor</button>
+            </div>
+            <div class="monetization-card">
+                <h3>Affiliate Partner Program</h3>
+                <p>Earn 30% commission on every subscription referred</p>
+                <button class="affiliate-btn" onclick="joinAffiliate()">Join Affiliate Program</button>
+            </div>
+            <div class="monetization-card">
+                <h3>Content Creator Partnership</h3>
+                <p>Create content on YouTube/TikTok and earn revenue share</p>
+                <button class="affiliate-btn" onclick="becomeCreator()">Become a Creator</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <h2>Success Stories from Our Community</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Algebra Master transformed my understanding of algebra. From struggling student to A+ performer!"</p>
+                <strong>- Sarah Johnson</strong>
+                <span>High School Student</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"The VR features make learning so immersive and engaging. I've earned $500 as an affiliate partner!"</p>
+                <strong>- Mike Chen</strong>
+                <span>Affiliate Partner</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Excellent for preparing for exams. The comprehensive theory modules covered everything I needed."</p>
+                <strong>- Emma Rodriguez</strong>
+                <span>University Student</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>support@algebramaster.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Online Worldwide</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="contact-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Live Chat & Tutor System -->
+    <section class="chat-section">
+        <h2>24/7 Live Tutor Support & Chat</h2>
+        <p class="section-subtitle">Connect with Expert Tutors Anytime, Anywhere</p>
+        
+        <div class="chat-container">
+            <div class="tutors-directory">
+                <h3>Available Tutors</h3>
+                <div class="tutors-list">
+                    <div class="tutor-card">
+                        <div class="tutor-header">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%236366f1'/%3E%3Ctext x='50' y='55' font-size='40' fill='white' text-anchor='middle' dominant-baseline='middle'%3EAM%3C/text%3E%3C/svg%3E" alt="Alex Martinez" class="tutor-avatar">
+                            <div class="tutor-info">
+                                <h4>Alex Martinez</h4>
+                                <span class="tutor-badge online">● Online</span>
+                            </div>
+                        </div>
+                        <div class="tutor-details">
+                            <p><strong>Specialty:</strong> Quadratic Equations & Systems</p>
+                            <p><strong>Rating:</strong> ⭐⭐⭐⭐⭐ (4.95/5)</p>
+                            <p><strong>Students Helped:</strong> 2,847</p>
+                            <p><strong>Response Time:</strong> < 2 minutes</p>
+                            <p><strong>Rate:</strong> $25/hour</p>
+                        </div>
+                        <button class="chat-btn" onclick="startChat('Alex Martinez', 25)">Chat Now</button>
+                    </div>
+
+                    <div class="tutor-card">
+                        <div class="tutor-header">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%3810b981'/%3E%3Ctext x='50' y='55' font-size='40' fill='white' text-anchor='middle' dominant-baseline='middle'%3ESK%3C/text%3E%3C/svg%3E" alt="Sophia Khan" class="tutor-avatar">
+                            <div class="tutor-info">
+                                <h4>Sophia Khan</h4>
+                                <span class="tutor-badge online">● Online</span>
+                            </div>
+                        </div>
+                        <div class="tutor-details">
+                            <p><strong>Specialty:</strong> Polynomials & Functions</p>
+                            <p><strong>Rating:</strong> ⭐⭐⭐⭐⭐ (4.98/5)</p>
+                            <p><strong>Students Helped:</strong> 3,156</p>
+                            <p><strong>Response Time:</strong> < 1 minute</p>
+                            <p><strong>Rate:</strong> $30/hour</p>
+                        </div>
+                        <button class="chat-btn" onclick="startChat('Sophia Khan', 30)">Chat Now</button>
+                    </div>
+
+                    <div class="tutor-card">
+                        <div class="tutor-header">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23f59e0b'/%3E%3Ctext x='50' y='55' font-size='40' fill='white' text-anchor='middle' dominant-baseline='middle'%3EJW%3C/text%3E%3C/svg%3E" alt="James Wilson" class="tutor-avatar">
+                            <div class="tutor-info">
+                                <h4>James Wilson</h4>
+                                <span class="tutor-badge online">● Online</span>
+                            </div>
+                        </div>
+                        <div class="tutor-details">
+                            <p><strong>Specialty:</strong> Linear Equations & Graphs</p>
+                            <p><strong>Rating:</strong> ⭐⭐⭐⭐ (4.89/5)</p>
+                            <p><strong>Students Helped:</strong> 1,923</p>
+                            <p><strong>Response Time:</strong> < 3 minutes</p>
+                            <p><strong>Rate:</strong> $20/hour</p>
+                        </div>
+                        <button class="chat-btn" onclick="startChat('James Wilson', 20)">Chat Now</button>
+                    </div>
+
+                    <div class="tutor-card">
+                        <div class="tutor-header">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%238b5cf6'/%3E%3Ctext x='50' y='55' font-size='40' fill='white' text-anchor='middle' dominant-baseline='middle'%3EEB%3C/text%3E%3C/svg%3E" alt="Emma Brown" class="tutor-avatar">
+                            <div class="tutor-info">
+                                <h4>Emma Brown</h4>
+                                <span class="tutor-badge offline">● Away</span>
+                            </div>
+                        </div>
+                        <div class="tutor-details">
+                            <p><strong>Specialty:</strong> Advanced Algebra & SAT Prep</p>
+                            <p><strong>Rating:</strong> ⭐⭐⭐⭐⭐ (4.97/5)</p>
+                            <p><strong>Students Helped:</strong> 4,201</p>
+                            <p><strong>Next Available:</strong> In 15 minutes</p>
+                            <p><strong>Rate:</strong> $35/hour</p>
+                        </div>
+                        <button class="chat-btn" onclick="scheduleChat('Emma Brown', 35)">Schedule Session</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chat Window -->
+            <div class="chat-window" id="chatWindow" style="display:none;">
+                <div class="chat-header">
+                    <div class="chat-tutor-info">
+                        <h4 id="chatTutorName">Tutor Name</h4>
+                        <span id="chatTutorStatus" class="status online">● Online</span>
+                    </div>
+                    <div class="chat-controls">
+                        <button class="chat-info-btn" onclick="showTutorProfile()">📋 Profile</button>
+                        <button class="close-chat-btn" onclick="closeChat()">✕</button>
+                    </div>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message tutor-message">
+                        <div class="message-content">
+                            <p>Hi! 👋 I'm here to help you with algebra. What topic would you like to work on today?</p>
+                            <span class="message-time">14:32</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-area">
+                    <div class="typing-indicator" id="typingIndicator" style="display:none;">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <input type="text" id="chatInput" placeholder="Type your question..." onkeypress="handleChatMessage(event)">
+                    <button class="send-btn" onclick="sendChatMessage()">Send</button>
+                </div>
+
+                <div class="session-timer">
+                    <p>Session Time: <span id="sessionTime">00:00</span></p>
+                    <p class="session-cost">Estimated Cost: $<span id="sessionCost">0.00</span></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pricing Info -->
+        <div class="tutor-pricing-info">
+            <h3>How Chat Billing Works</h3>
+            <div class="billing-details">
+                <div class="billing-item">
+                    <h4>💳 VR Master Members</h4>
+                    <p>✓ 5 FREE tutoring hours per month included</p>
+                    <p>✓ Additional hours at 20% discount</p>
+                </div>
+                <div class="billing-item">
+                    <h4>💳 Pro Members</h4>
+                    <p>✓ 2 FREE tutoring sessions per month (30 min each)</p>
+                    <p>✓ Additional sessions at regular rates</p>
+                </div>
+                <div class="billing-item">
+                    <h4>💳 Free Members</h4>
+                    <p>✓ Pay-per-session model</p>
+                    <p>✓ Rates vary by tutor ($20-$35/hour)</p>
+                </div>
+            </div>
+            <p class="billing-note">💡 All sessions are billed in 15-minute increments. Payment processed securely after each session.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Algebra Master. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="algebra-script.js"></script>
+</body>
+</html>
